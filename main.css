@@ -1,0 +1,263 @@
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+.chil1 {
+  display: flex;
+  flex-direction: column;
+  height: 700px;
+  img {
+    height: 33px;
+    width: 158px;
+    margin-bottom: 140px;
+  }
+  div {
+    h1 {
+      font-size: 64px;
+      width: 400px;
+      span {
+        color: #ce9898;
+      }
+    }
+  }
+  p {
+    color: #ce9898;
+    font-size: 16px;
+    width: 400px;
+    margin-bottom: 130px;
+  }
+}
+.email-box {
+  display: flex;
+  align-items: center;
+  width: 445px;
+  height: 56px;
+  background: #ffffff;
+  border-radius: 50px;
+  padding: 5px 5px 5px 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  box-sizing: border-box;
+}
+
+.email-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-family: sans-serif;
+  font-size: 16px;
+  color: #a0a0a0;
+  background: transparent;
+}
+
+.email-box input::placeholder {
+  color: #cccccc;
+}
+
+.email-box button {
+  width: 70px;
+  height: 46px;
+  background: linear-gradient(to right, #f8a5a5, #f07b7b); /* Pushti gradient */
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.email-box button:hover {
+  transform: scale(1.03);
+}
+
+.arrow {
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 4px;
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+.email-box button {
+  width: 70px;
+  height: 46px;
+  background: linear-gradient(to right, #f8a5a5, #f07b7b);
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 10px rgba(240, 123, 123, 0.3);
+}
+
+.email-box button:hover {
+  opacity: 0.85;
+
+  transform: translateY(-5px) scale(1.1);
+
+  box-shadow: 0 8px 20px rgba(240, 123, 123, 0.4);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffffff 0%, #fff5f5 100%);
+}
+
+.parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.chil1 {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 10%;
+  flex: 1;
+}
+
+.chil1 img.brend {
+  height: 33px;
+  width: 158px;
+  margin-bottom: 80px;
+}
+
+.chil1 h1 {
+  font-size: 64px;
+  max-width: 450px;
+  line-height: 1.1;
+  letter-spacing: 15px;
+  font-weight: 300;
+  color: #413a3a;
+  margin-bottom: 20px;
+}
+
+.chil1 h1 span {
+  color: #ce9898;
+  font-weight: 300;
+}
+
+.chil1 p {
+  color: #ce9898;
+  font-size: 16px;
+  max-width: 450px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.chil2 {
+  flex: 1;
+  height: 100vh;
+}
+
+.chil2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.email-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 445px;
+  height: 56px;
+  background: #ffffff;
+  border-radius: 50px;
+  padding: 5px 5px 5px 25px;
+  box-shadow: 0 10px 30px rgba(206, 152, 152, 0.2);
+  border: 1px solid #ce9898;
+  box-sizing: border-box;
+}
+
+.email-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #413a3a;
+  background: transparent;
+}
+
+.email-box button {
+  width: 80px;
+  height: 46px;
+  background: linear-gradient(135deg, #f8a5a5, #ee8c8c);
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(238, 140, 140, 0.4);
+}
+
+.email-box button:hover {
+  opacity: 0.8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(238, 140, 140, 0.6);
+}
+
+.arrow {
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 4px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 992px) {
+  .parent {
+    flex-direction: column-reverse;
+  }
+
+  .chil2 {
+    width: 100%;
+    height: 40vh;
+  }
+
+  .chil1 {
+    padding: 60px 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .chil1 img.brend {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    margin-bottom: 0;
+  }
+
+  .chil1 h1 {
+    font-size: 40px;
+    letter-spacing: 10px;
+    margin-top: 40px;
+  }
+
+  .email-box {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .chil1 h1 {
+    font-size: 32px;
+  }
+
+  .chil1 img.brend {
+    height: 24px;
+    width: auto;
+  }
+}
